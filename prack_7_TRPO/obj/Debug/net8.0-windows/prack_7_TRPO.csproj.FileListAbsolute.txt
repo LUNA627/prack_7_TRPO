@@ -21,3 +21,6 @@ C:\Users\LUNA\Desktop\prack_7_TRPO\prack_7_TRPO\obj\Debug\net8.0-windows\prack_7
 C:\Users\LUNA\Desktop\prack_7_TRPO\prack_7_TRPO\obj\Debug\net8.0-windows\ref\prack_7_TRPO.dll
 C:\Users\LUNA\Desktop\prack_7_TRPO\prack_7_TRPO\obj\Debug\net8.0-windows\EnterPorm.g.cs
 C:\Users\LUNA\Desktop\prack_7_TRPO\prack_7_TRPO\obj\Debug\net8.0-windows\EnterPorm.baml
+C:\Users\LUNA\Desktop\prack_7_TRPO\prack_7_TRPO\obj\Debug\net8.0-windows\prack_7_TRPO.sourcelink.json
+C:\Users\LUNA\Desktop\prack_7_TRPO\prack_7_TRPO\obj\Debug\net8.0-windows\InfoDoctor.g.cs
+C:\Users\LUNA\Desktop\prack_7_TRPO\prack_7_TRPO\obj\Debug\net8.0-windows\InfoDoctor.baml

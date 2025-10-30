@@ -3,16 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|c:\\users\\luna\\desktop\\prack_7_trpo\\prack_7_trpo\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|solutionrelative:prack_7_trpo\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|c:\\users\\luna\\desktop\\prack_7_trpo\\prack_7_trpo\\workwithdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|solutionrelative:prack_7_trpo\\workwithdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|c:\\users\\luna\\desktop\\prack_7_trpo\\prack_7_trpo\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|solutionrelative:prack_7_trpo\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|c:\\users\\luna\\desktop\\prack_7_trpo\\prack_7_trpo\\infodoctor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|solutionrelative:prack_7_trpo\\infodoctor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|c:\\users\\luna\\desktop\\prack_7_trpo\\prack_7_trpo\\infodoctor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|solutionrelative:prack_7_trpo\\infodoctor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|c:\\users\\luna\\desktop\\prack_7_trpo\\prack_7_trpo\\enterporm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|solutionrelative:prack_7_trpo\\enterporm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|c:\\users\\luna\\desktop\\prack_7_trpo\\prack_7_trpo\\enterporm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|solutionrelative:prack_7_trpo\\enterporm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|c:\\users\\luna\\desktop\\prack_7_trpo\\prack_7_trpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|solutionrelative:prack_7_trpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|c:\\users\\luna\\desktop\\prack_7_trpo\\prack_7_trpo\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|solutionrelative:prack_7_trpo\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DBE96954-47C0-409F-9E06-1E69796C5ED3}|prack_7_TRPO\\prack_7_TRPO.csproj|c:\\users\\luna\\desktop\\prack_7_trpo\\prack_7_trpo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -26,17 +46,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "Doctor.cs",
               "DocumentMoniker": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\Doctor.cs",
               "RelativeDocumentMoniker": "prack_7_TRPO\\Doctor.cs",
               "ToolTip": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\Doctor.cs",
               "RelativeToolTip": "prack_7_TRPO\\Doctor.cs",
-              "ViewState": "AgIAAFkAAAAAAAAAAAAAwH4AAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAcwBIAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-29T14:08:55.081Z",
               "IsPinned": true,
@@ -44,19 +64,73 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "EnterPorm.xaml",
-              "DocumentMoniker": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\EnterPorm.xaml",
-              "RelativeDocumentMoniker": "prack_7_TRPO\\EnterPorm.xaml",
-              "ToolTip": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\EnterPorm.xaml*",
-              "RelativeToolTip": "prack_7_TRPO\\EnterPorm.xaml*",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-29T18:18:00.79Z",
+              "DocumentIndex": 1,
+              "Title": "WorkWithData.cs",
+              "DocumentMoniker": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\WorkWithData.cs",
+              "RelativeDocumentMoniker": "prack_7_TRPO\\WorkWithData.cs",
+              "ToolTip": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\WorkWithData.cs",
+              "RelativeToolTip": "prack_7_TRPO\\WorkWithData.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA5wEMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T14:48:22.716Z",
+              "IsPinned": true,
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\App.xaml.cs",
+              "RelativeDocumentMoniker": "prack_7_TRPO\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\App.xaml.cs",
+              "RelativeToolTip": "prack_7_TRPO\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T15:59:24.553Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InfoDoctor.xaml",
+              "DocumentMoniker": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\InfoDoctor.xaml",
+              "RelativeDocumentMoniker": "prack_7_TRPO\\InfoDoctor.xaml",
+              "ToolTip": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\InfoDoctor.xaml",
+              "RelativeToolTip": "prack_7_TRPO\\InfoDoctor.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-30T16:55:41.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InfoDoctor.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\InfoDoctor.xaml.cs",
+              "RelativeDocumentMoniker": "prack_7_TRPO\\InfoDoctor.xaml.cs",
+              "ToolTip": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\InfoDoctor.xaml.cs",
+              "RelativeToolTip": "prack_7_TRPO\\InfoDoctor.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAWwBwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T17:35:16.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EnterPorm.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\EnterPorm.xaml.cs",
+              "RelativeDocumentMoniker": "prack_7_TRPO\\EnterPorm.xaml.cs",
+              "ToolTip": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\EnterPorm.xaml.cs",
+              "RelativeToolTip": "prack_7_TRPO\\EnterPorm.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswCkAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T15:25:44.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\MainWindow.xaml",
               "RelativeDocumentMoniker": "prack_7_TRPO\\MainWindow.xaml",
@@ -68,13 +142,25 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
+              "Title": "EnterPorm.xaml",
+              "DocumentMoniker": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\EnterPorm.xaml",
+              "RelativeDocumentMoniker": "prack_7_TRPO\\EnterPorm.xaml",
+              "ToolTip": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\EnterPorm.xaml",
+              "RelativeToolTip": "prack_7_TRPO\\EnterPorm.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-29T18:18:00.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "prack_7_TRPO\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\MainWindow.xaml.cs*",
-              "RelativeToolTip": "prack_7_TRPO\\MainWindow.xaml.cs*",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAowFAAAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\LUNA\\Desktop\\prack_7_TRPO\\prack_7_TRPO\\MainWindow.xaml.cs",
+              "RelativeToolTip": "prack_7_TRPO\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwG4AAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-29T13:42:11.549Z",
               "EditorCaption": ""

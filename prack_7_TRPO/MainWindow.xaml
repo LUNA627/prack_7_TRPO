@@ -37,12 +37,12 @@
         <Label Content="Пароль" Grid.Row="5" Grid.Column="0" FontSize="16" HorizontalAlignment="Left" VerticalAlignment="Center"/>
         <Label Content="Подтверждение пароля" Grid.Row="6" Grid.Column="0" FontSize="16" HorizontalAlignment="Left" VerticalAlignment="Center"/>
 
-        <TextBox Text="{Binding Name}" Grid.Row="1" Grid.Column="1" Margin="5, 5, 15, 5"/>
-        <TextBox Text="{Binding LastName}" Grid.Row="2" Grid.Column="1" Margin="5, 5, 15, 5"/>
-        <TextBox Text="{Binding MiddleName}" Grid.Row="3" Grid.Column="1" Margin="5, 5, 15, 5"/>
-        <TextBox Text="{Binding Specialisation}" Grid.Row="4" Grid.Column="1" Margin="5, 5, 15, 5"/>
+        <TextBox x:Name="NameBox" Grid.Row="1" Grid.Column="1" Margin="5, 5, 15, 5" TextChanged="NameBox_TextChanged"/>
+        <TextBox x:Name="LastNameBox" Grid.Row="2" Grid.Column="1" Margin="5, 5, 15, 5" TextChanged="LastNameBox_TextChanged"/>
+        <TextBox x:Name="MiddleNameBox" Grid.Row="3" Grid.Column="1" Margin="5, 5, 15, 5" TextChanged="MiddleNameBox_TextChanged"/>
+        <TextBox x:Name="SpecialisationBox" Grid.Row="4" Grid.Column="1" Margin="5, 5, 15, 5" TextChanged="SpecialisationBox_TextChanged"/>
         <PasswordBox x:Name="PasswordBox" PasswordChanged="PasswordBox_PasswordChanged" Grid.Row="5" Grid.Column="1" Margin="5, 5, 15, 5"/>
-        <PasswordBox Grid.Row="6" Grid.Column="1" Margin="5, 5, 15, 5"/>
+        <PasswordBox x:Name="TryPassBox" Grid.Row="6" Grid.Column="1" Margin="5, 5, 15, 5"/>
 
         <WrapPanel Grid.Row="7" Grid.Column="1" Background="LightGray" Margin="5" HorizontalAlignment="Center" DockPanel.Dock="Top" Width="520" Height="100">
             <Label Content="* Поле для пароля должно содержать минимум 8 символов." Margin="10"></Label>

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("prack_7_TRPO")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e640b1b0012495a79fa492f485c66ae76c10e7bd")]
 [assembly: System.Reflection.AssemblyProductAttribute("prack_7_TRPO")]
 [assembly: System.Reflection.AssemblyTitleAttribute("prack_7_TRPO")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

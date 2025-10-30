@@ -8,6 +8,7 @@ using System.Printing;
 using System.Runtime.CompilerServices;
 using System.Text;
 using System.Text.Json;
+using System.Text.Json.Serialization;
 using System.Threading.Tasks;
 using System.Windows;
 
@@ -19,7 +20,7 @@ namespace prack_7_TRPO
         public int Id
         {
             get => _id;
-            private set
+            set
             {
                 _id = value;
                 OnPropertyChanged();
@@ -138,14 +139,16 @@ namespace prack_7_TRPO
             Id = GenerateUniqId();
         }
 
-        public Doctor(Doctor other_doctor) : this()
+       /* [JsonConstructor]
+        public Doctor(int id, string name, string lastName, string middleName, string specialisation, string password)
         {
-            Name = other_doctor.Name;
-            LastName = other_doctor.LastName;
-            MiddleName = other_doctor.MiddleName;
-            Specialisation = other_doctor.Specialisation;
-            Password = other_doctor.Password;
-        }
+            Id = id;
+            Name = name;
+            LastName = lastName;
+            MiddleName = middleName;
+            Specialisation = specialisation;
+            Password = password;
+        }*/
 
     }
 }
